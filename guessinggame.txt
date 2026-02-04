@@ -1,0 +1,27 @@
+Create variables to store userChoice to play game, 
+userGuess to guess the number, and GuessNumber to store the computer's number to guess
+
+Begin DOWHILE
+    Prompt user: "Do you want to play a guessing game? (y/n)"
+    IF userChoice is y:
+        Have the program choose a number between 1 and 100
+        Store the number in GuessNumber
+        Prompt user: "I am thinking of a number between 1 and 100. Can you guess
+                        it within 7 tries?"
+        Begin for loop that runs 7 times
+            Prompt user for their guess
+            IF UserGuess equals GuessNumber
+                Print: "You Win!"
+                Break the loop
+
+            ELSE
+                Print: "Incorrect! Try again!"
+                iterate for loop
+                IF for loop condition reaches final iteration
+                Print "Sorry, You Lose!"
+        END for loop
+    ELSE
+        Print "Bye!"
+WHILE userOption is equal to y, the loop continues
+END DOWHILE
+            
